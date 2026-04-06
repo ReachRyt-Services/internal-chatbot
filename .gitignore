@@ -1,0 +1,11 @@
+node_modules
+dist
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.xlsx
+cutoff_data.json
+fee_data.json
+# Note: src/data/*.json are the processed data files, keep them.
