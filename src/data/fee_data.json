@@ -2,84 +2,84 @@
   {
     "college": "Karpagam Academy of Higher Education (KAHE) - Engineering",
     "course": "BE Civil Engineering",
-    "gq_fee": "\u20b980,000",
+    "gq_fee": "1,00,000",
     "mq_fee": "\u2014",
     "notes": "Based on % slab: 80%+ / 70-79% / 60-69%"
   },
   {
     "college": "Karpagam Academy of Higher Education (KAHE) - Engineering",
     "course": "BE Mechanical Engineering",
-    "gq_fee": "\u20b990,000",
+    "gq_fee": "1,10,000",
     "mq_fee": "\u2014",
     "notes": "Admission 10,000 + Health card 500 + App fee 1,000 (one time)"
   },
   {
     "college": "Karpagam Academy of Higher Education (KAHE) - Engineering",
     "course": "BE EEE",
-    "gq_fee": "\u20b91,10,000",
+    "gq_fee": "1,50,000",
     "mq_fee": "\u2014",
     "notes": "Admission 10,000 + Health card 500 + App fee 1,000 (one time)"
   },
   {
     "college": "Karpagam Academy of Higher Education (KAHE) - Engineering",
     "course": "BE ECE",
-    "gq_fee": "\u20b92,00,000",
+    "gq_fee": "2,50,000",
     "mq_fee": "\u2014",
     "notes": "Admission 10,000 + Health card 500 + App fee 1,000 (one time)"
   },
   {
     "college": "Karpagam Academy of Higher Education (KAHE) - Engineering",
     "course": "BE CSE",
-    "gq_fee": "\u20b92,25,000",
+    "gq_fee": "2,75,000",
     "mq_fee": "\u2014",
     "notes": "Admission 10,000 + Health card 500 + App fee 1,000 (one time)"
   },
   {
     "college": "Karpagam Academy of Higher Education (KAHE) - Engineering",
     "course": "B.Tech AI & DS",
-    "gq_fee": "\u20b92,25,000",
+    "gq_fee": "2,75,000",
     "mq_fee": "\u2014",
     "notes": "Admission 10,000 + Health card 500 + App fee 1,000 (one time)"
   },
   {
     "college": "Karpagam Academy of Higher Education (KAHE) - Engineering",
     "course": "BE CSE Cyber Security",
-    "gq_fee": "\u20b92,25,000",
+    "gq_fee": "2,75,000",
     "mq_fee": "\u2014",
     "notes": "Admission 10,000 + Health card 500 + App fee 1,000 (one time)"
   },
   {
     "college": "Karpagam Academy of Higher Education (KAHE) - Engineering",
     "course": "B.Tech Food Technology",
-    "gq_fee": "\u20b91,10,000",
+    "gq_fee": "1,50,000",
     "mq_fee": "\u2014",
     "notes": "Admission 10,000 + Health card 500 + App fee 1,000 (one time)"
   },
   {
     "college": "Karpagam Academy of Higher Education (KAHE) - Engineering",
     "course": "BE Biomedical Engineering",
-    "gq_fee": "\u20b91,25,000",
+    "gq_fee": "1,75,000",
     "mq_fee": "\u2014",
     "notes": "Admission 10,000 + Health card 500 + App fee 1,000 (one time)"
   },
   {
     "college": "Karpagam Academy of Higher Education (KAHE) - Engineering",
     "course": "B.Tech Biotechnology",
-    "gq_fee": "\u20b91,25,000",
+    "gq_fee": "1,75,000",
     "mq_fee": "\u2014",
     "notes": "Admission 10,000 + Health card 500 + App fee 1,000 (one time)"
   },
   {
     "college": "Karpagam Academy of Higher Education (KAHE) - Engineering",
     "course": "B.Tech CSBS (TCS)",
-    "gq_fee": "\u20b92,00,000",
+    "gq_fee": "2,50,000",
     "mq_fee": "\u2014",
     "notes": "Admission 10,000 + Health card 500 + App fee 1,000 (one time)"
   },
   {
     "college": "Karpagam Academy of Higher Education (KAHE) - Engineering",
     "course": "BE VLSI",
-    "gq_fee": "\u20b91,75,000",
+    "gq_fee": "2,25,000",
     "mq_fee": "\u2014",
     "notes": "Admission 10,000 + Health card 500 + App fee 1,000 (one time)"
   },
@@ -331,14 +331,14 @@
   {
     "college": "KAHE - College of Arts & Science",
     "course": "B.Sc IT",
-    "gq_fee": "\u20b942,000",
+    "gq_fee": "46,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "KAHE - College of Arts & Science",
     "course": "Computer Technology",
-    "gq_fee": "\u20b942,000",
+    "gq_fee": "46,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
@@ -366,7 +366,7 @@
   {
     "college": "KAHE - College of Arts & Science",
     "course": "B.Com (various)",
-    "gq_fee": "\u20b940,000",
+    "gq_fee": "55,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
@@ -394,28 +394,28 @@
   {
     "college": "KAHE - College of Arts & Science",
     "course": "M.Sc CS",
-    "gq_fee": "\u20b925,000",
+    "gq_fee": "36,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "KAHE - College of Arts & Science",
     "course": "Physics",
-    "gq_fee": "\u20b925,000",
+    "gq_fee": "36,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "KAHE - College of Arts & Science",
     "course": "Chemistry",
-    "gq_fee": "\u20b925,000",
+    "gq_fee": "36,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "KAHE - College of Arts & Science",
     "course": "Biotech",
-    "gq_fee": "\u20b925,000",
+    "gq_fee": "36,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
@@ -681,21 +681,21 @@
   {
     "college": "Rathinam College of Arts & Science - B.Com Courses",
     "course": "B.Com Corporate Secretaryship",
-    "gq_fee": "\u20b980,000",
+    "gq_fee": "1,25,000/yr",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Rathinam College of Arts & Science - B.Com Courses",
     "course": "ACCA",
-    "gq_fee": "\u20b980,000",
+    "gq_fee": "1,25,000/yr",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Rathinam College of Arts & Science - B.Com Courses",
     "course": "Professional Accounting",
-    "gq_fee": "\u20b980,000",
+    "gq_fee": "1,25,000/yr",
     "mq_fee": "\u2014",
     "notes": ""
   },
@@ -801,42 +801,42 @@
     "college": "Nehru Group (NIET/NIT) - Engineering",
     "course": "Aeronautical",
     "gq_fee": "\u20b91,00,000/yr",
-    "mq_fee": "\u20b91,50,000",
+    "mq_fee": "2,00,000/yr",
     "notes": ""
   },
   {
     "college": "Nehru Group (NIET/NIT) - Engineering",
     "course": "CSE",
     "gq_fee": "\u20b91,00,000/yr",
-    "mq_fee": "\u20b91,50,000",
+    "mq_fee": "2,00,000/yr",
     "notes": ""
   },
   {
     "college": "Nehru Group (NIET/NIT) - Engineering",
     "course": "AIDS",
     "gq_fee": "\u20b91,00,000/yr",
-    "mq_fee": "\u20b91,50,000",
+    "mq_fee": "2,00,000/yr",
     "notes": ""
   },
   {
     "college": "Nehru Group (NIET/NIT) - Engineering",
     "course": "IT",
     "gq_fee": "\u20b91,00,000/yr",
-    "mq_fee": "\u20b91,50,000",
+    "mq_fee": "2,00,000/yr",
     "notes": ""
   },
   {
     "college": "Nehru Group (NIET/NIT) - Engineering",
     "course": "CSE AIML",
     "gq_fee": "\u20b91,00,000/yr",
-    "mq_fee": "\u20b91,50,000",
+    "mq_fee": "2,00,000/yr",
     "notes": ""
   },
   {
     "college": "Nehru Group (NIET/NIT) - Engineering",
     "course": "Cyber (MQ)",
     "gq_fee": "\u20b91,00,000/yr",
-    "mq_fee": "\u20b91,50,000",
+    "mq_fee": "2,00,000/yr",
     "notes": ""
   },
   {
@@ -850,49 +850,49 @@
     "college": "Nehru Group (NIET/NIT) - Engineering",
     "course": "EEE",
     "gq_fee": "\u20b980,000/yr",
-    "mq_fee": "\u20b91,00,000",
+    "mq_fee": "1,25,000/yr",
     "notes": ""
   },
   {
     "college": "Nehru Group (NIET/NIT) - Engineering",
     "course": "Mechatronics (MQ)",
     "gq_fee": "\u20b980,000/yr",
-    "mq_fee": "\u20b91,00,000",
+    "mq_fee": "1,25,000/yr",
     "notes": ""
   },
   {
     "college": "Nehru Group (NIET/NIT) - Engineering",
     "course": "Civil",
-    "gq_fee": "\u20b960,000",
+    "gq_fee": "80,000/yr",
     "mq_fee": "\u20b985,000/yr",
     "notes": ""
   },
   {
     "college": "Nehru Group (NIET/NIT) - Engineering",
     "course": "Agri",
-    "gq_fee": "\u20b960,000",
+    "gq_fee": "80,000/yr",
     "mq_fee": "\u20b985,000/yr",
     "notes": ""
   },
   {
     "college": "Nehru Group (NIET/NIT) - Engineering",
     "course": "Food Technology (NIT GQ)",
-    "gq_fee": "\u20b960,000",
+    "gq_fee": "80,000/yr",
     "mq_fee": "\u20b985,000/yr",
     "notes": ""
   },
   {
     "college": "Nehru Group (NIET/NIT) - Engineering",
     "course": "Lateral Entry (most branches)",
-    "gq_fee": "\u20b975,000",
-    "mq_fee": "\u20b985,000",
+    "gq_fee": "1,00,000/yr",
+    "mq_fee": "1,00,000/yr",
     "notes": ""
   },
   {
     "college": "Nehru Group (NIET/NIT) - Engineering",
     "course": "MBA (NIT)",
     "gq_fee": "\u20b925,000/sem",
-    "mq_fee": "\u20b940,000",
+    "mq_fee": "50,000/sem",
     "notes": ""
   },
   {
@@ -905,7 +905,7 @@
   {
     "college": "Nehru Group (NIET/NIT) - Engineering",
     "course": "ME (all streams)",
-    "gq_fee": "\u20b920,000",
+    "gq_fee": "25,000/sem",
     "mq_fee": "\u20b925,000/sem",
     "notes": ""
   },
@@ -919,35 +919,35 @@
   {
     "college": "Nehru Group (NIET/NIT) - Engineering",
     "course": "B.Des Interior Design",
-    "gq_fee": "\u20b985,000",
-    "mq_fee": "\u20b985,000",
+    "gq_fee": "1,00,000/yr",
+    "mq_fee": "1,00,000/yr",
     "notes": ""
   },
   {
     "college": "Nehru Arts & Science College (NASC)",
     "course": "Management",
-    "gq_fee": "\u20b915,000",
+    "gq_fee": "50,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nehru Arts & Science College (NASC)",
     "course": "Commerce",
-    "gq_fee": "\u20b915,000",
+    "gq_fee": "50,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nehru Arts & Science College (NASC)",
     "course": "CS",
-    "gq_fee": "\u20b915,000",
+    "gq_fee": "50,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nehru Arts & Science College (NASC)",
     "course": "Science (UG) - Fee per sem",
-    "gq_fee": "\u20b915,000",
+    "gq_fee": "50,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
@@ -1186,35 +1186,35 @@
     "college": "Dhanalakshmi Srinivasan College of Engineering (Autonomous)",
     "course": "BE Biomedical",
     "gq_fee": "\u20b980,000/yr",
-    "mq_fee": "\u20b91,00,000",
+    "mq_fee": "1,10,000/yr",
     "notes": "Admission 10,000 + App 1,000 | Hostel 90,000/yr"
   },
   {
     "college": "Dhanalakshmi Srinivasan College of Engineering (Autonomous)",
     "course": "Biotech",
     "gq_fee": "\u20b980,000/yr",
-    "mq_fee": "\u20b91,00,000",
+    "mq_fee": "1,10,000/yr",
     "notes": "Admission 10,000 + App 1,000 | Hostel 90,000/yr"
   },
   {
     "college": "Dhanalakshmi Srinivasan College of Engineering (Autonomous)",
     "course": "Food Tech",
     "gq_fee": "\u20b980,000/yr",
-    "mq_fee": "\u20b91,00,000",
+    "mq_fee": "1,10,000/yr",
     "notes": "Admission 10,000 + App 1,000 | Hostel 90,000/yr"
   },
   {
     "college": "Dhanalakshmi Srinivasan College of Engineering (Autonomous)",
     "course": "Agri",
     "gq_fee": "\u20b980,000/yr",
-    "mq_fee": "\u20b91,00,000",
+    "mq_fee": "1,10,000/yr",
     "notes": "Admission 10,000 + App 1,000 | Hostel 90,000/yr"
   },
   {
     "college": "Dhanalakshmi Srinivasan College of Engineering (Autonomous)",
     "course": "EEE",
     "gq_fee": "\u20b980,000/yr",
-    "mq_fee": "\u20b91,00,000",
+    "mq_fee": "1,10,000/yr",
     "notes": "Admission 10,000 + App 1,000 | Hostel 90,000/yr"
   },
   {
@@ -1297,35 +1297,35 @@
   {
     "college": "Sasurie Group - Annur Arts & Science",
     "course": "BBA",
-    "gq_fee": "\u20b965,000",
+    "gq_fee": "80,000/yr",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Sasurie Group - Annur Arts & Science",
     "course": "BCA",
-    "gq_fee": "\u20b965,000",
+    "gq_fee": "80,000/yr",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Sasurie Group - Annur Arts & Science",
     "course": "B.Com",
-    "gq_fee": "\u20b965,000",
+    "gq_fee": "80,000/yr",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Sasurie Group - Annur Arts & Science",
     "course": "B.Sc CS",
-    "gq_fee": "\u20b965,000",
+    "gq_fee": "80,000/yr",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Sasurie Group - Annur Arts & Science",
     "course": "IT (Standard)",
-    "gq_fee": "\u20b965,000",
+    "gq_fee": "80,000/yr",
     "mq_fee": "\u2014",
     "notes": ""
   },
@@ -1571,49 +1571,49 @@
     "college": "Kathir College of Engineering (Autonomous)",
     "course": "B.Tech AIDS",
     "gq_fee": "\u20b990,000/yr",
-    "mq_fee": "\u20b91,00,000",
+    "mq_fee": "1,40,000/yr",
     "notes": "Admission 10,000 | Hostel 90,000/yr"
   },
   {
     "college": "Kathir College of Engineering (Autonomous)",
     "course": "CSE",
     "gq_fee": "\u20b990,000/yr",
-    "mq_fee": "\u20b91,00,000",
+    "mq_fee": "1,40,000/yr",
     "notes": "Admission 10,000 | Hostel 90,000/yr"
   },
   {
     "college": "Kathir College of Engineering (Autonomous)",
     "course": "AI&ML",
     "gq_fee": "\u20b990,000/yr",
-    "mq_fee": "\u20b91,00,000",
+    "mq_fee": "1,40,000/yr",
     "notes": "Admission 10,000 | Hostel 90,000/yr"
   },
   {
     "college": "Kathir College of Engineering (Autonomous)",
     "course": "CCE",
     "gq_fee": "\u20b990,000/yr",
-    "mq_fee": "\u20b91,00,000",
+    "mq_fee": "1,40,000/yr",
     "notes": "Admission 10,000 | Hostel 90,000/yr"
   },
   {
     "college": "Kathir College of Engineering (Autonomous)",
     "course": "ECE",
     "gq_fee": "\u20b990,000/yr",
-    "mq_fee": "\u20b91,00,000",
+    "mq_fee": "1,40,000/yr",
     "notes": "Admission 10,000 | Hostel 90,000/yr"
   },
   {
     "college": "Kathir College of Engineering (Autonomous)",
     "course": "BE EEE",
     "gq_fee": "\u20b965,000/yr",
-    "mq_fee": "\u20b965,000",
+    "mq_fee": "80,000/yr",
     "notes": "Admission 10,000 | Hostel 90,000/yr"
   },
   {
     "college": "Kathir College of Engineering (Autonomous)",
     "course": "Mech",
     "gq_fee": "\u20b965,000/yr",
-    "mq_fee": "\u20b965,000",
+    "mq_fee": "80,000/yr",
     "notes": "Admission 10,000 | Hostel 90,000/yr"
   },
   {
@@ -1626,8 +1626,8 @@
   {
     "college": "Kathir College of Engineering (Autonomous)",
     "course": "Lateral Entry CCE/ECE/EEE/Mech",
-    "gq_fee": "\u20b950,000",
-    "mq_fee": "\u20b950,000",
+    "gq_fee": "65,000/yr",
+    "mq_fee": "80,000/yr",
     "notes": "Admission 10,000 | Hostel 90,000/yr"
   },
   {
@@ -1640,49 +1640,49 @@
   {
     "college": "Kathir College of Arts & Science",
     "course": "B.Com",
-    "gq_fee": "\u20b916,500",
+    "gq_fee": "25,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Kathir College of Arts & Science",
     "course": "B.Sc CS",
-    "gq_fee": "\u20b916,500",
+    "gq_fee": "25,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Kathir College of Arts & Science",
     "course": "IT",
-    "gq_fee": "\u20b916,500",
+    "gq_fee": "25,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Kathir College of Arts & Science",
     "course": "Biotech",
-    "gq_fee": "\u20b916,500",
+    "gq_fee": "25,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Kathir College of Arts & Science",
     "course": "AI&ML",
-    "gq_fee": "\u20b916,500",
+    "gq_fee": "25,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Kathir College of Arts & Science",
     "course": "M.Com",
-    "gq_fee": "\u20b912,000",
+    "gq_fee": "15,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Kathir College of Arts & Science",
     "course": "M.Sc CS",
-    "gq_fee": "\u20b912,000",
+    "gq_fee": "15,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
@@ -1703,78 +1703,78 @@
   {
     "college": "Hindustan College of Engineering & Technology (HICET)",
     "course": "AIDS",
-    "gq_fee": "\u20b91,85,000",
-    "mq_fee": "\u20b91,85,000",
+    "gq_fee": "1,90,000/yr",
+    "mq_fee": "1,90,000/yr",
     "notes": ""
   },
   {
     "college": "Hindustan College of Engineering & Technology (HICET)",
     "course": "AIML",
-    "gq_fee": "\u20b91,85,000",
-    "mq_fee": "\u20b91,85,000",
+    "gq_fee": "1,90,000/yr",
+    "mq_fee": "1,90,000/yr",
     "notes": ""
   },
   {
     "college": "Hindustan College of Engineering & Technology (HICET)",
     "course": "IT",
-    "gq_fee": "\u20b91,85,000",
-    "mq_fee": "\u20b91,85,000",
+    "gq_fee": "1,90,000/yr",
+    "mq_fee": "1,90,000/yr",
     "notes": ""
   },
   {
     "college": "Hindustan College of Engineering & Technology (HICET)",
     "course": "ECE",
-    "gq_fee": "\u20b91,85,000",
-    "mq_fee": "\u20b91,85,000",
+    "gq_fee": "1,90,000/yr",
+    "mq_fee": "1,90,000/yr",
     "notes": ""
   },
   {
     "college": "Hindustan College of Engineering & Technology (HICET)",
     "course": "CS&BS",
-    "gq_fee": "\u20b91,85,000",
-    "mq_fee": "\u20b91,85,000",
+    "gq_fee": "1,90,000/yr",
+    "mq_fee": "1,90,000/yr",
     "notes": ""
   },
   {
     "college": "Hindustan College of Engineering & Technology (HICET)",
     "course": "Aero",
-    "gq_fee": "\u20b91,00,000",
-    "mq_fee": "\u20b91,00,000",
+    "gq_fee": "1,26,000/yr",
+    "mq_fee": "1,26,000/yr",
     "notes": ""
   },
   {
     "college": "Hindustan College of Engineering & Technology (HICET)",
     "course": "Biomedical",
-    "gq_fee": "\u20b91,00,000",
-    "mq_fee": "\u20b91,00,000",
+    "gq_fee": "1,26,000/yr",
+    "mq_fee": "1,26,000/yr",
     "notes": ""
   },
   {
     "college": "Hindustan College of Engineering & Technology (HICET)",
     "course": "Civil",
-    "gq_fee": "\u20b91,00,000",
-    "mq_fee": "\u20b91,00,000",
+    "gq_fee": "1,26,000/yr",
+    "mq_fee": "1,26,000/yr",
     "notes": ""
   },
   {
     "college": "Hindustan College of Engineering & Technology (HICET)",
     "course": "EEE",
-    "gq_fee": "\u20b91,00,000",
-    "mq_fee": "\u20b91,00,000",
+    "gq_fee": "1,26,000/yr",
+    "mq_fee": "1,26,000/yr",
     "notes": ""
   },
   {
     "college": "Hindustan College of Engineering & Technology (HICET)",
     "course": "Mech",
-    "gq_fee": "\u20b91,00,000",
-    "mq_fee": "\u20b91,00,000",
+    "gq_fee": "1,26,000/yr",
+    "mq_fee": "1,26,000/yr",
     "notes": ""
   },
   {
     "college": "Hindustan College of Engineering & Technology (HICET)",
     "course": "Mechatronics",
-    "gq_fee": "\u20b91,00,000",
-    "mq_fee": "\u20b91,00,000",
+    "gq_fee": "1,26,000/yr",
+    "mq_fee": "1,26,000/yr",
     "notes": ""
   },
   {
@@ -1794,8 +1794,8 @@
   {
     "college": "Hindustan College of Engineering & Technology (HICET)",
     "course": "ME (various)",
-    "gq_fee": "\u20b930,000",
-    "mq_fee": "\u20b930,000",
+    "gq_fee": "50,000/yr",
+    "mq_fee": "50,000/yr",
     "notes": ""
   },
   {
@@ -1857,84 +1857,84 @@
   {
     "college": "Hindusthan Arts & Science (HICAS)",
     "course": "B.Com (various)",
-    "gq_fee": "\u20b925,000",
+    "gq_fee": "45,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Hindusthan Arts & Science (HICAS)",
     "course": "BBA (various)",
-    "gq_fee": "\u20b931,500",
+    "gq_fee": "42,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Hindusthan Arts & Science (HICAS)",
     "course": "B.Sc CS",
-    "gq_fee": "\u20b942,000",
+    "gq_fee": "51,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Hindusthan Arts & Science (HICAS)",
     "course": "BCA",
-    "gq_fee": "\u20b942,000",
+    "gq_fee": "51,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Hindusthan Arts & Science (HICAS)",
     "course": "IT",
-    "gq_fee": "\u20b942,000",
+    "gq_fee": "51,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Hindusthan Arts & Science (HICAS)",
     "course": "CT",
-    "gq_fee": "\u20b942,000",
+    "gq_fee": "51,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Hindusthan Arts & Science (HICAS)",
     "course": "AIML",
-    "gq_fee": "\u20b942,000",
+    "gq_fee": "51,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Hindusthan Arts & Science (HICAS)",
     "course": "Data Science",
-    "gq_fee": "\u20b942,000",
+    "gq_fee": "51,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Hindusthan Arts & Science (HICAS)",
     "course": "Cyber",
-    "gq_fee": "\u20b942,000",
+    "gq_fee": "51,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Hindusthan Arts & Science (HICAS)",
     "course": "B.Sc Biotechnology",
-    "gq_fee": "\u20b933,000",
+    "gq_fee": "36,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Hindusthan Arts & Science (HICAS)",
     "course": "Microbiology",
-    "gq_fee": "\u20b933,000",
+    "gq_fee": "36,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Hindusthan Arts & Science (HICAS)",
     "course": "MBA (Elite/MQ/CQ)",
-    "gq_fee": "\u20b965,000",
+    "gq_fee": "1,15,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
@@ -1998,42 +1998,42 @@
     "college": "Sri Shakthi Institute of Engineering & Technology",
     "course": "BE EEE",
     "gq_fee": "\u20b91,25,000/yr",
-    "mq_fee": "\u20b91,50,000",
+    "mq_fee": "2,00,000/yr",
     "notes": "Book fees 15,000 common for all"
   },
   {
     "college": "Sri Shakthi Institute of Engineering & Technology",
     "course": "Civil",
     "gq_fee": "\u20b91,25,000/yr",
-    "mq_fee": "\u20b91,50,000",
+    "mq_fee": "2,00,000/yr",
     "notes": "Book fees 15,000 common for all"
   },
   {
     "college": "Sri Shakthi Institute of Engineering & Technology",
     "course": "Food Tech",
     "gq_fee": "\u20b91,25,000/yr",
-    "mq_fee": "\u20b91,50,000",
+    "mq_fee": "2,00,000/yr",
     "notes": "Book fees 15,000 common for all"
   },
   {
     "college": "Sri Shakthi Institute of Engineering & Technology",
     "course": "Biotech",
     "gq_fee": "\u20b91,25,000/yr",
-    "mq_fee": "\u20b91,50,000",
+    "mq_fee": "2,00,000/yr",
     "notes": "Book fees 15,000 common for all"
   },
   {
     "college": "Sri Shakthi Institute of Engineering & Technology",
     "course": "Agri",
     "gq_fee": "\u20b91,25,000/yr",
-    "mq_fee": "\u20b91,50,000",
+    "mq_fee": "2,00,000/yr",
     "notes": "Book fees 15,000 common for all"
   },
   {
     "college": "Sri Shakthi Institute of Engineering & Technology",
     "course": "BME",
     "gq_fee": "\u20b91,25,000/yr",
-    "mq_fee": "\u20b91,50,000",
+    "mq_fee": "2,00,000/yr",
     "notes": "Book fees 15,000 common for all"
   },
   {
@@ -2130,42 +2130,42 @@
   {
     "college": "KG College of Arts & Science (KECAS)",
     "course": "B.Sc CS",
-    "gq_fee": "\u20b91,00,000",
+    "gq_fee": "1,10,000/yr",
     "mq_fee": "\u2014",
     "notes": "Admission 15,000"
   },
   {
     "college": "KG College of Arts & Science (KECAS)",
     "course": "BCA",
-    "gq_fee": "\u20b91,00,000",
+    "gq_fee": "1,10,000/yr",
     "mq_fee": "\u2014",
     "notes": "Admission 15,000"
   },
   {
     "college": "KG College of Arts & Science (KECAS)",
     "course": "IT",
-    "gq_fee": "\u20b91,00,000",
+    "gq_fee": "1,10,000/yr",
     "mq_fee": "\u2014",
     "notes": "Admission 15,000"
   },
   {
     "college": "KG College of Arts & Science (KECAS)",
     "course": "CT",
-    "gq_fee": "\u20b91,00,000",
+    "gq_fee": "1,10,000/yr",
     "mq_fee": "\u2014",
     "notes": "Admission 15,000"
   },
   {
     "college": "KG College of Arts & Science (KECAS)",
     "course": "CS AI&DS",
-    "gq_fee": "\u20b91,00,000",
+    "gq_fee": "1,10,000/yr",
     "mq_fee": "\u2014",
     "notes": "Admission 15,000"
   },
   {
     "college": "KG College of Arts & Science (KECAS)",
     "course": "CS with CS",
-    "gq_fee": "\u20b91,00,000",
+    "gq_fee": "1,10,000/yr",
     "mq_fee": "\u2014",
     "notes": "Admission 15,000"
   },
@@ -2474,42 +2474,42 @@
     "college": "Aditya Institute of Technology",
     "course": "B.Tech AIDS",
     "gq_fee": "\u20b91,20,000/yr",
-    "mq_fee": "\u20b91,50,000",
+    "mq_fee": "1,60,000/yr",
     "notes": "Admission 10,000 + App 500 | Hostel 80,000/yr | Merit: 180+ cutoff = tuition + 50% hostel waiver"
   },
   {
     "college": "Aditya Institute of Technology",
     "course": "CSE",
     "gq_fee": "\u20b91,20,000/yr",
-    "mq_fee": "\u20b91,50,000",
+    "mq_fee": "1,60,000/yr",
     "notes": "Admission 10,000 + App 500 | Hostel 80,000/yr | Merit: 180+ cutoff = tuition + 50% hostel waiver"
   },
   {
     "college": "Aditya Institute of Technology",
     "course": "IT",
     "gq_fee": "\u20b91,20,000/yr",
-    "mq_fee": "\u20b91,50,000",
+    "mq_fee": "1,60,000/yr",
     "notes": "Admission 10,000 + App 500 | Hostel 80,000/yr | Merit: 180+ cutoff = tuition + 50% hostel waiver"
   },
   {
     "college": "Aditya Institute of Technology",
     "course": "BE Civil",
     "gq_fee": "\u20b980,000/yr",
-    "mq_fee": "\u20b980,000",
+    "mq_fee": "90,000/yr",
     "notes": "Admission 10,000 + App 500 | Hostel 80,000/yr | Merit: 180+ cutoff = tuition + 50% hostel waiver"
   },
   {
     "college": "Aditya Institute of Technology",
     "course": "Mech",
     "gq_fee": "\u20b980,000/yr",
-    "mq_fee": "\u20b980,000",
+    "mq_fee": "90,000/yr",
     "notes": "Admission 10,000 + App 500 | Hostel 80,000/yr | Merit: 180+ cutoff = tuition + 50% hostel waiver"
   },
   {
     "college": "Aditya Institute of Technology",
     "course": "EEE",
     "gq_fee": "\u20b980,000/yr",
-    "mq_fee": "\u20b980,000",
+    "mq_fee": "90,000/yr",
     "notes": "Admission 10,000 + App 500 | Hostel 80,000/yr | Merit: 180+ cutoff = tuition + 50% hostel waiver"
   },
   {
@@ -2907,43 +2907,43 @@
   {
     "college": "EASA College of Engineering & Technology (Autonomous)",
     "course": "ME CSE",
-    "gq_fee": "\u20b950,000",
-    "mq_fee": "\u20b950,000",
+    "gq_fee": "70,000/yr",
+    "mq_fee": "70,000/yr",
     "notes": "App 2,500 + Admission 10,000 | Hostel 90,000/yr"
   },
   {
     "college": "EASA College of Engineering & Technology (Autonomous)",
     "course": "Comm",
-    "gq_fee": "\u20b950,000",
-    "mq_fee": "\u20b950,000",
+    "gq_fee": "70,000/yr",
+    "mq_fee": "70,000/yr",
     "notes": "App 2,500 + Admission 10,000 | Hostel 90,000/yr"
   },
   {
     "college": "EASA College of Engineering & Technology (Autonomous)",
     "course": "Power",
-    "gq_fee": "\u20b950,000",
-    "mq_fee": "\u20b950,000",
+    "gq_fee": "70,000/yr",
+    "mq_fee": "70,000/yr",
     "notes": "App 2,500 + Admission 10,000 | Hostel 90,000/yr"
   },
   {
     "college": "EASA College of Engineering & Technology (Autonomous)",
     "course": "Mfg",
-    "gq_fee": "\u20b950,000",
-    "mq_fee": "\u20b950,000",
+    "gq_fee": "70,000/yr",
+    "mq_fee": "70,000/yr",
     "notes": "App 2,500 + Admission 10,000 | Hostel 90,000/yr"
   },
   {
     "college": "EASA College of Engineering & Technology (Autonomous)",
     "course": "Construction",
-    "gq_fee": "\u20b950,000",
-    "mq_fee": "\u20b950,000",
+    "gq_fee": "70,000/yr",
+    "mq_fee": "70,000/yr",
     "notes": "App 2,500 + Admission 10,000 | Hostel 90,000/yr"
   },
   {
     "college": "EASA College of Engineering & Technology (Autonomous)",
     "course": "Structural",
-    "gq_fee": "\u20b950,000",
-    "mq_fee": "\u20b950,000",
+    "gq_fee": "70,000/yr",
+    "mq_fee": "70,000/yr",
     "notes": "App 2,500 + Admission 10,000 | Hostel 90,000/yr"
   },
   {
@@ -3012,8 +3012,8 @@
   {
     "college": "Suguna College of Engineering",
     "course": "Lateral Entry (all)",
-    "gq_fee": "\u20b940,000",
-    "mq_fee": "\u20b940,000",
+    "gq_fee": "65,000/yr",
+    "mq_fee": "75,000/yr",
     "notes": "Admission 6,000 | Hostel & Mess 50,000/yr | Sports Quota: National 75% off / State 50% off"
   },
   {
@@ -3033,28 +3033,28 @@
   {
     "college": "Suguna College of Arts & Science",
     "course": "B.Com PA",
-    "gq_fee": "\u20b922,000",
+    "gq_fee": "28,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Suguna College of Arts & Science",
     "course": "BBA",
-    "gq_fee": "\u20b922,000",
+    "gq_fee": "28,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Suguna College of Arts & Science",
     "course": "BBA CA",
-    "gq_fee": "\u20b922,000",
+    "gq_fee": "28,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Suguna College of Arts & Science",
     "course": "BCA",
-    "gq_fee": "\u20b922,000",
+    "gq_fee": "28,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
@@ -3082,14 +3082,14 @@
   {
     "college": "Suguna College of Arts & Science",
     "course": "M.Com",
-    "gq_fee": "\u20b915,000",
+    "gq_fee": "20,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Suguna College of Arts & Science",
     "course": "M.Sc CS with Data Analytics",
-    "gq_fee": "\u20b915,000",
+    "gq_fee": "20,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
@@ -3194,28 +3194,28 @@
   {
     "college": "CMS College of Science & Commerce (Autonomous)",
     "course": "BCA",
-    "gq_fee": "\u20b935,500",
+    "gq_fee": "35,550/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "CMS College of Science & Commerce (Autonomous)",
     "course": "B.Sc CS",
-    "gq_fee": "\u20b935,500",
+    "gq_fee": "35,550/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "CMS College of Science & Commerce (Autonomous)",
     "course": "CT",
-    "gq_fee": "\u20b935,500",
+    "gq_fee": "35,550/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "CMS College of Science & Commerce (Autonomous)",
     "course": "IT",
-    "gq_fee": "\u20b935,500",
+    "gq_fee": "35,550/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
@@ -3278,14 +3278,14 @@
   {
     "college": "CMS College of Science & Commerce (Autonomous)",
     "course": "B.Sc Data Science",
-    "gq_fee": "\u20b935,000",
+    "gq_fee": "42,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "CMS College of Science & Commerce (Autonomous)",
     "course": "Forensic Science",
-    "gq_fee": "\u20b935,000",
+    "gq_fee": "42,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
@@ -3873,35 +3873,35 @@
   {
     "college": "KMCH Institute of Allied Health Sciences",
     "course": "B.Sc Cardiac",
-    "gq_fee": "\u20b91",
+    "gq_fee": "3.5L/yr range",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "KMCH Institute of Allied Health Sciences",
     "course": "OT",
-    "gq_fee": "\u20b91",
+    "gq_fee": "3.5L/yr range",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "KMCH Institute of Allied Health Sciences",
     "course": "Radiography",
-    "gq_fee": "\u20b91",
+    "gq_fee": "3.5L/yr range",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "KMCH Institute of Allied Health Sciences",
     "course": "Dialysis",
-    "gq_fee": "\u20b91",
+    "gq_fee": "3.5L/yr range",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "KMCH Institute of Allied Health Sciences",
     "course": "Physician Asst (1yr in lakhs shown)",
-    "gq_fee": "\u20b91",
+    "gq_fee": "3.5L/yr range",
     "mq_fee": "\u2014",
     "notes": ""
   },
@@ -3909,70 +3909,70 @@
     "college": "CIET - Coimbatore Institute of Engineering & Technology",
     "course": "CSE",
     "gq_fee": "\u20b990,000/yr",
-    "mq_fee": "\u20b91,15,000",
+    "mq_fee": "1,40,000/yr",
     "notes": "Admission 10,000 | Hostel 85,000/yr"
   },
   {
     "college": "CIET - Coimbatore Institute of Engineering & Technology",
     "course": "Cyber",
     "gq_fee": "\u20b990,000/yr",
-    "mq_fee": "\u20b91,15,000",
+    "mq_fee": "1,40,000/yr",
     "notes": "Admission 10,000 | Hostel 85,000/yr"
   },
   {
     "college": "CIET - Coimbatore Institute of Engineering & Technology",
     "course": "AI&ML",
     "gq_fee": "\u20b990,000/yr",
-    "mq_fee": "\u20b91,15,000",
+    "mq_fee": "1,40,000/yr",
     "notes": "Admission 10,000 | Hostel 85,000/yr"
   },
   {
     "college": "CIET - Coimbatore Institute of Engineering & Technology",
     "course": "IT",
     "gq_fee": "\u20b990,000/yr",
-    "mq_fee": "\u20b91,15,000",
+    "mq_fee": "1,40,000/yr",
     "notes": "Admission 10,000 | Hostel 85,000/yr"
   },
   {
     "college": "CIET - Coimbatore Institute of Engineering & Technology",
     "course": "AIDS",
     "gq_fee": "\u20b990,000/yr",
-    "mq_fee": "\u20b91,15,000",
+    "mq_fee": "1,40,000/yr",
     "notes": "Admission 10,000 | Hostel 85,000/yr"
   },
   {
     "college": "CIET - Coimbatore Institute of Engineering & Technology",
     "course": "ECE",
     "gq_fee": "\u20b990,000/yr",
-    "mq_fee": "\u20b91,15,000",
+    "mq_fee": "1,40,000/yr",
     "notes": "Admission 10,000 | Hostel 85,000/yr"
   },
   {
     "college": "CIET - Coimbatore Institute of Engineering & Technology",
     "course": "VLSI",
     "gq_fee": "\u20b990,000/yr",
-    "mq_fee": "\u20b91,15,000",
+    "mq_fee": "1,40,000/yr",
     "notes": "Admission 10,000 | Hostel 85,000/yr"
   },
   {
     "college": "CIET - Coimbatore Institute of Engineering & Technology",
     "course": "Mech",
     "gq_fee": "\u20b985,000/yr",
-    "mq_fee": "\u20b985,000",
+    "mq_fee": "90,000/yr",
     "notes": "Admission 10,000 | Hostel 85,000/yr"
   },
   {
     "college": "CIET - Coimbatore Institute of Engineering & Technology",
     "course": "Mechatronics",
     "gq_fee": "\u20b985,000/yr",
-    "mq_fee": "\u20b985,000",
+    "mq_fee": "90,000/yr",
     "notes": "Admission 10,000 | Hostel 85,000/yr"
   },
   {
     "college": "CIET - Coimbatore Institute of Engineering & Technology",
     "course": "EEE",
     "gq_fee": "\u20b985,000/yr",
-    "mq_fee": "\u20b985,000",
+    "mq_fee": "90,000/yr",
     "notes": "Admission 10,000 | Hostel 85,000/yr"
   },
   {
@@ -4188,29 +4188,29 @@
   {
     "college": "Akshaya College of Engineering & Technology (Autonomous)",
     "course": "Mechatronics",
-    "gq_fee": "\u20b960,000",
-    "mq_fee": "\u20b975,000",
+    "gq_fee": "80,000/yr",
+    "mq_fee": "1,00,000/yr",
     "notes": "Admission 10,000 + App 1,000 | Hostel 75,000"
   },
   {
     "college": "Akshaya College of Engineering & Technology (Autonomous)",
     "course": "Civil",
-    "gq_fee": "\u20b960,000",
-    "mq_fee": "\u20b975,000",
+    "gq_fee": "80,000/yr",
+    "mq_fee": "1,00,000/yr",
     "notes": "Admission 10,000 + App 1,000 | Hostel 75,000"
   },
   {
     "college": "Akshaya College of Engineering & Technology (Autonomous)",
     "course": "EEE",
-    "gq_fee": "\u20b960,000",
-    "mq_fee": "\u20b975,000",
+    "gq_fee": "80,000/yr",
+    "mq_fee": "1,00,000/yr",
     "notes": "Admission 10,000 + App 1,000 | Hostel 75,000"
   },
   {
     "college": "Akshaya College of Engineering & Technology (Autonomous)",
     "course": "Mech",
-    "gq_fee": "\u20b960,000",
-    "mq_fee": "\u20b975,000",
+    "gq_fee": "80,000/yr",
+    "mq_fee": "1,00,000/yr",
     "notes": "Admission 10,000 + App 1,000 | Hostel 75,000"
   },
   {
@@ -4259,28 +4259,28 @@
     "college": "United Institute of Technology (Autonomous)",
     "course": "AI&DS",
     "gq_fee": "\u20b91,20,000/yr",
-    "mq_fee": "\u20b91,50,000",
+    "mq_fee": "3,00,000/yr",
     "notes": "Training & Placement 10,000 | Hostel 90,000/yr"
   },
   {
     "college": "United Institute of Technology (Autonomous)",
     "course": "IT",
     "gq_fee": "\u20b91,20,000/yr",
-    "mq_fee": "\u20b91,50,000",
+    "mq_fee": "3,00,000/yr",
     "notes": "Training & Placement 10,000 | Hostel 90,000/yr"
   },
   {
     "college": "United Institute of Technology (Autonomous)",
     "course": "CSE",
     "gq_fee": "\u20b91,20,000/yr",
-    "mq_fee": "\u20b91,50,000",
+    "mq_fee": "3,00,000/yr",
     "notes": "Training & Placement 10,000 | Hostel 90,000/yr"
   },
   {
     "college": "United Institute of Technology (Autonomous)",
     "course": "CSE Cyber (I-INNOVATE)",
     "gq_fee": "\u20b91,20,000/yr",
-    "mq_fee": "\u20b91,50,000",
+    "mq_fee": "3,00,000/yr",
     "notes": "Training & Placement 10,000 | Hostel 90,000/yr"
   },
   {
@@ -4426,35 +4426,35 @@
   {
     "college": "United College of Arts & Science",
     "course": "B.Com (various)",
-    "gq_fee": "\u20b925,000",
+    "gq_fee": "35,000/sem",
     "mq_fee": "\u2014",
     "notes": "Hostel 90,000/yr"
   },
   {
     "college": "United College of Arts & Science",
     "course": "B.Sc CS",
-    "gq_fee": "\u20b925,000",
+    "gq_fee": "35,000/sem",
     "mq_fee": "\u2014",
     "notes": "Hostel 90,000/yr"
   },
   {
     "college": "United College of Arts & Science",
     "course": "IT",
-    "gq_fee": "\u20b925,000",
+    "gq_fee": "35,000/sem",
     "mq_fee": "\u2014",
     "notes": "Hostel 90,000/yr"
   },
   {
     "college": "United College of Arts & Science",
     "course": "AIML",
-    "gq_fee": "\u20b925,000",
+    "gq_fee": "35,000/sem",
     "mq_fee": "\u2014",
     "notes": "Hostel 90,000/yr"
   },
   {
     "college": "United College of Arts & Science",
     "course": "BBA",
-    "gq_fee": "\u20b925,000",
+    "gq_fee": "35,000/sem",
     "mq_fee": "\u2014",
     "notes": "Hostel 90,000/yr"
   },
@@ -4776,21 +4776,21 @@
   {
     "college": "RVS Group (Other Colleges - B.Ed / MBA / Pharmacy / Nursing / AHS / Polytechnic)",
     "course": "MBA",
-    "gq_fee": "\u20b950,000",
+    "gq_fee": "70,000/yr",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "RVS Group (Other Colleges - B.Ed / MBA / Pharmacy / Nursing / AHS / Polytechnic)",
     "course": "MBA AI",
-    "gq_fee": "\u20b950,000",
+    "gq_fee": "70,000/yr",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "RVS Group (Other Colleges - B.Ed / MBA / Pharmacy / Nursing / AHS / Polytechnic)",
     "course": "Logistics",
-    "gq_fee": "\u20b950,000",
+    "gq_fee": "70,000/yr",
     "mq_fee": "\u2014",
     "notes": ""
   },
@@ -4818,21 +4818,21 @@
   {
     "college": "RVS Group (Other Colleges - B.Ed / MBA / Pharmacy / Nursing / AHS / Polytechnic)",
     "course": "AHS (Cardiac",
-    "gq_fee": "\u20b975,000",
+    "gq_fee": "1,50,000/yr",
     "mq_fee": "\u20b9Contact college",
     "notes": ""
   },
   {
     "college": "RVS Group (Other Colleges - B.Ed / MBA / Pharmacy / Nursing / AHS / Polytechnic)",
     "course": "OT",
-    "gq_fee": "\u20b975,000",
+    "gq_fee": "1,50,000/yr",
     "mq_fee": "\u20b9Contact college",
     "notes": ""
   },
   {
     "college": "RVS Group (Other Colleges - B.Ed / MBA / Pharmacy / Nursing / AHS / Polytechnic)",
     "course": "Radiology, etc.)",
-    "gq_fee": "\u20b975,000",
+    "gq_fee": "1,50,000/yr",
     "mq_fee": "\u20b9Contact college",
     "notes": ""
   },
@@ -4902,29 +4902,29 @@
   {
     "college": "PPG Group of Institutions - Engineering",
     "course": "Biomedical",
-    "gq_fee": "\u20b990,000",
-    "mq_fee": "\u20b91,00,000",
+    "gq_fee": "1,10,000/yr",
+    "mq_fee": "1,50,000/yr",
     "notes": ""
   },
   {
     "college": "PPG Group of Institutions - Engineering",
     "course": "ECE",
-    "gq_fee": "\u20b990,000",
-    "mq_fee": "\u20b91,00,000",
+    "gq_fee": "1,10,000/yr",
+    "mq_fee": "1,50,000/yr",
     "notes": ""
   },
   {
     "college": "PPG Group of Institutions - Engineering",
     "course": "Agri",
-    "gq_fee": "\u20b960,000",
-    "mq_fee": "\u20b975,000",
+    "gq_fee": "65,000/yr",
+    "mq_fee": "80,000/yr",
     "notes": ""
   },
   {
     "college": "PPG Group of Institutions - Engineering",
     "course": "Mech",
-    "gq_fee": "\u20b960,000",
-    "mq_fee": "\u20b975,000",
+    "gq_fee": "65,000/yr",
+    "mq_fee": "80,000/yr",
     "notes": ""
   },
   {
@@ -4972,8 +4972,8 @@
   {
     "college": "PPG College of Pharmacy",
     "course": "M.Pharm MQ/GQ",
-    "gq_fee": "\u20b970,000",
-    "mq_fee": "\u20b975,000",
+    "gq_fee": "75,000/yr",
+    "mq_fee": "1,00,000/yr",
     "notes": ""
   },
   {
@@ -5021,14 +5021,14 @@
   {
     "college": "PPG Nursing / Optometry / Occupational Therapy / Allied Health / Education",
     "course": "B.Ed",
-    "gq_fee": "\u20b945,000",
+    "gq_fee": "50,000/yr",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "PPG Nursing / Optometry / Occupational Therapy / Allied Health / Education",
     "course": "M.Ed",
-    "gq_fee": "\u20b945,000",
+    "gq_fee": "50,000/yr",
     "mq_fee": "\u2014",
     "notes": ""
   },
@@ -5042,63 +5042,63 @@
   {
     "college": "PPG College of Arts & Science",
     "course": "B.Com PA/CA",
-    "gq_fee": "\u20b930,000",
+    "gq_fee": "35,000/sem",
     "mq_fee": "\u2014",
     "notes": "Registration 5,000 + App 400 | Hostel 40,000/sem"
   },
   {
     "college": "PPG College of Arts & Science",
     "course": "B.Com",
-    "gq_fee": "\u20b930,000",
+    "gq_fee": "35,000/sem",
     "mq_fee": "\u2014",
     "notes": "Registration 5,000 + App 400 | Hostel 40,000/sem"
   },
   {
     "college": "PPG College of Arts & Science",
     "course": "B.Com IT",
-    "gq_fee": "\u20b930,000",
+    "gq_fee": "35,000/sem",
     "mq_fee": "\u2014",
     "notes": "Registration 5,000 + App 400 | Hostel 40,000/sem"
   },
   {
     "college": "PPG College of Arts & Science",
     "course": "AI",
-    "gq_fee": "\u20b930,000",
+    "gq_fee": "35,000/sem",
     "mq_fee": "\u2014",
     "notes": "Registration 5,000 + App 400 | Hostel 40,000/sem"
   },
   {
     "college": "PPG College of Arts & Science",
     "course": "B.Sc CS",
-    "gq_fee": "\u20b930,000",
+    "gq_fee": "35,000/sem",
     "mq_fee": "\u2014",
     "notes": "Registration 5,000 + App 400 | Hostel 40,000/sem"
   },
   {
     "college": "PPG College of Arts & Science",
     "course": "CS with AI",
-    "gq_fee": "\u20b930,000",
+    "gq_fee": "35,000/sem",
     "mq_fee": "\u2014",
     "notes": "Registration 5,000 + App 400 | Hostel 40,000/sem"
   },
   {
     "college": "PPG College of Arts & Science",
     "course": "IT",
-    "gq_fee": "\u20b930,000",
+    "gq_fee": "35,000/sem",
     "mq_fee": "\u2014",
     "notes": "Registration 5,000 + App 400 | Hostel 40,000/sem"
   },
   {
     "college": "PPG College of Arts & Science",
     "course": "BBA",
-    "gq_fee": "\u20b930,000",
+    "gq_fee": "35,000/sem",
     "mq_fee": "\u2014",
     "notes": "Registration 5,000 + App 400 | Hostel 40,000/sem"
   },
   {
     "college": "PPG College of Arts & Science",
     "course": "BCA",
-    "gq_fee": "\u20b930,000",
+    "gq_fee": "35,000/sem",
     "mq_fee": "\u2014",
     "notes": "Registration 5,000 + App 400 | Hostel 40,000/sem"
   },
@@ -5161,29 +5161,29 @@
   {
     "college": "Sri Ranganathar Institute of Engineering & Technology (Autonomous, NAAC A+)",
     "course": "EEE",
-    "gq_fee": "\u20b960,000",
-    "mq_fee": "\u20b970,000",
+    "gq_fee": "70,000/yr",
+    "mq_fee": "85,000/yr",
     "notes": "Admission UG 10,500 / PG 5,500 | Placement 10,000/yr | Hostel 90,000/yr"
   },
   {
     "college": "Sri Ranganathar Institute of Engineering & Technology (Autonomous, NAAC A+)",
     "course": "Mech",
-    "gq_fee": "\u20b960,000",
-    "mq_fee": "\u20b970,000",
+    "gq_fee": "70,000/yr",
+    "mq_fee": "85,000/yr",
     "notes": "Admission UG 10,500 / PG 5,500 | Placement 10,000/yr | Hostel 90,000/yr"
   },
   {
     "college": "Sri Ranganathar Institute of Engineering & Technology (Autonomous, NAAC A+)",
     "course": "Civil",
-    "gq_fee": "\u20b960,000",
-    "mq_fee": "\u20b970,000",
+    "gq_fee": "70,000/yr",
+    "mq_fee": "85,000/yr",
     "notes": "Admission UG 10,500 / PG 5,500 | Placement 10,000/yr | Hostel 90,000/yr"
   },
   {
     "college": "Sri Ranganathar Institute of Engineering & Technology (Autonomous, NAAC A+)",
     "course": "Lateral Entry (all)",
-    "gq_fee": "\u20b950,000",
-    "mq_fee": "\u20b950,000",
+    "gq_fee": "1,00,000/yr",
+    "mq_fee": "1,00,000/yr",
     "notes": "Admission UG 10,500 / PG 5,500 | Placement 10,000/yr | Hostel 90,000/yr"
   },
   {
@@ -5309,84 +5309,84 @@
     "college": "VSB College of Engineering (Autonomous)",
     "course": "CSE (GQ/MQ Pack 1/2/3)",
     "gq_fee": "\u20b91,25,000/yr",
-    "mq_fee": "\u20b92,75,000",
+    "mq_fee": "3,25,000/yr",
     "notes": "MQ fee depends on placement package achieved"
   },
   {
     "college": "VSB College of Engineering (Autonomous)",
     "course": "IT",
     "gq_fee": "\u20b91,25,000/yr",
-    "mq_fee": "\u20b92,25,000",
+    "mq_fee": "2,75,000/yr",
     "notes": "MQ fee depends on placement package achieved"
   },
   {
     "college": "VSB College of Engineering (Autonomous)",
     "course": "AIDS",
     "gq_fee": "\u20b91,25,000/yr",
-    "mq_fee": "\u20b92,25,000",
+    "mq_fee": "2,75,000/yr",
     "notes": "MQ fee depends on placement package achieved"
   },
   {
     "college": "VSB College of Engineering (Autonomous)",
     "course": "AIML",
     "gq_fee": "\u20b91,25,000/yr",
-    "mq_fee": "\u20b92,25,000",
+    "mq_fee": "2,75,000/yr",
     "notes": "MQ fee depends on placement package achieved"
   },
   {
     "college": "VSB College of Engineering (Autonomous)",
     "course": "ECE",
     "gq_fee": "\u20b91,25,000/yr",
-    "mq_fee": "\u20b92,25,000",
+    "mq_fee": "2,75,000/yr",
     "notes": "MQ fee depends on placement package achieved"
   },
   {
     "college": "VSB College of Engineering (Autonomous)",
     "course": "EEE",
     "gq_fee": "\u20b91,25,000/yr",
-    "mq_fee": "\u20b91,50,000",
+    "mq_fee": "2,00,000/yr",
     "notes": "MQ fee depends on placement package achieved"
   },
   {
     "college": "VSB College of Engineering (Autonomous)",
     "course": "Mech",
     "gq_fee": "\u20b91,00,000/yr",
-    "mq_fee": "\u20b91,00,000",
+    "mq_fee": "1,50,000/yr",
     "notes": "MQ fee depends on placement package achieved"
   },
   {
     "college": "Park Group of Institutions - Park College of Engg & Tech (Autonomous)",
     "course": "AI&DS",
     "gq_fee": "\u20b990,000/yr",
-    "mq_fee": "\u20b91,30,000",
+    "mq_fee": "1,50,000/yr",
     "notes": "Admission 7,000 + 12,000 | Placement 10,000/yr | Hostel 75,000"
   },
   {
     "college": "Park Group of Institutions - Park College of Engg & Tech (Autonomous)",
     "course": "CSE",
     "gq_fee": "\u20b990,000/yr",
-    "mq_fee": "\u20b91,30,000",
+    "mq_fee": "1,50,000/yr",
     "notes": "Admission 7,000 + 12,000 | Placement 10,000/yr | Hostel 75,000"
   },
   {
     "college": "Park Group of Institutions - Park College of Engg & Tech (Autonomous)",
     "course": "IT",
     "gq_fee": "\u20b990,000/yr",
-    "mq_fee": "\u20b91,30,000",
+    "mq_fee": "1,50,000/yr",
     "notes": "Admission 7,000 + 12,000 | Placement 10,000/yr | Hostel 75,000"
   },
   {
     "college": "Park Group of Institutions - Park College of Engg & Tech (Autonomous)",
     "course": "CSE Cyber",
     "gq_fee": "\u20b990,000/yr",
-    "mq_fee": "\u20b91,30,000",
+    "mq_fee": "1,50,000/yr",
     "notes": "Admission 7,000 + 12,000 | Placement 10,000/yr | Hostel 75,000"
   },
   {
     "college": "Park Group of Institutions - Park College of Engg & Tech (Autonomous)",
     "course": "ECE (GQ)",
     "gq_fee": "\u20b990,000/yr",
-    "mq_fee": "\u20b91,30,000",
+    "mq_fee": "1,50,000/yr",
     "notes": "Admission 7,000 + 12,000 | Placement 10,000/yr | Hostel 75,000"
   },
   {
@@ -5616,14 +5616,14 @@
   {
     "college": "Pollachi Institute of Engineering & Technology (PIE Tech)",
     "course": "EEE",
-    "gq_fee": "\u20b950,000",
+    "gq_fee": "65,000/yr",
     "mq_fee": "\u20b970,000/yr",
     "notes": "Admission 5,000 + App 5,000"
   },
   {
     "college": "Pollachi Institute of Engineering & Technology (PIE Tech)",
     "course": "Civil",
-    "gq_fee": "\u20b950,000",
+    "gq_fee": "65,000/yr",
     "mq_fee": "\u20b970,000/yr",
     "notes": "Admission 5,000 + App 5,000"
   },
@@ -5637,70 +5637,70 @@
   {
     "college": "Pollachi Institute of Engineering & Technology (PIE Tech)",
     "course": "Lateral Entry all",
-    "gq_fee": "\u20b940,000",
+    "gq_fee": "50,000/yr",
     "mq_fee": "\u20b955,000/yr",
     "notes": "Admission 5,000 + App 5,000"
   },
   {
     "college": "Pollachi College of Arts & Science (PCAS)",
     "course": "B.Com",
-    "gq_fee": "\u20b910,000",
+    "gq_fee": "16,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Pollachi College of Arts & Science (PCAS)",
     "course": "B.Com CA",
-    "gq_fee": "\u20b910,000",
+    "gq_fee": "16,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Pollachi College of Arts & Science (PCAS)",
     "course": "PA",
-    "gq_fee": "\u20b910,000",
+    "gq_fee": "16,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Pollachi College of Arts & Science (PCAS)",
     "course": "IT",
-    "gq_fee": "\u20b910,000",
+    "gq_fee": "16,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Pollachi College of Arts & Science (PCAS)",
     "course": "E-Com",
-    "gq_fee": "\u20b910,000",
+    "gq_fee": "16,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Pollachi College of Arts & Science (PCAS)",
     "course": "B&F",
-    "gq_fee": "\u20b910,000",
+    "gq_fee": "16,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Pollachi College of Arts & Science (PCAS)",
     "course": "B.Sc DS",
-    "gq_fee": "\u20b916,000",
+    "gq_fee": "20,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Pollachi College of Arts & Science (PCAS)",
     "course": "IT",
-    "gq_fee": "\u20b916,000",
+    "gq_fee": "20,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Pollachi College of Arts & Science (PCAS)",
     "course": "CS",
-    "gq_fee": "\u20b916,000",
+    "gq_fee": "20,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
@@ -5735,35 +5735,35 @@
   {
     "college": "Sri Ramakrishna College of Arts & Science for Women",
     "course": "B.Com CA",
-    "gq_fee": "\u20b938,000",
+    "gq_fee": "42,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Sri Ramakrishna College of Arts & Science for Women",
     "course": "B.Sc CS with Data Analytics",
-    "gq_fee": "\u20b938,000",
+    "gq_fee": "42,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Sri Ramakrishna College of Arts & Science for Women",
     "course": "B.Sc IT",
-    "gq_fee": "\u20b938,000",
+    "gq_fee": "42,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Sri Ramakrishna College of Arts & Science for Women",
     "course": "CS",
-    "gq_fee": "\u20b938,000",
+    "gq_fee": "42,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Sri Ramakrishna College of Arts & Science for Women",
     "course": "AI-ML",
-    "gq_fee": "\u20b938,000",
+    "gq_fee": "42,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
@@ -5784,161 +5784,161 @@
   {
     "college": "Sri Ramakrishna College of Arts & Science for Women",
     "course": "BBA CA",
-    "gq_fee": "\u20b931,000",
+    "gq_fee": "38,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Sri Ramakrishna College of Arts & Science for Women",
     "course": "BCA",
-    "gq_fee": "\u20b931,000",
+    "gq_fee": "38,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Sri Ramakrishna College of Arts & Science for Women",
     "course": "M.Com CA",
-    "gq_fee": "\u20b929,000",
+    "gq_fee": "30,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Sri Ramakrishna College of Arts & Science for Women",
     "course": "M.Sc Data Analytics",
-    "gq_fee": "\u20b929,000",
+    "gq_fee": "30,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Sri Ramakrishna College of Arts & Science for Women",
     "course": "Micro",
-    "gq_fee": "\u20b929,000",
+    "gq_fee": "30,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Sri Ramakrishna College of Arts & Science for Women",
     "course": "Biochem",
-    "gq_fee": "\u20b929,000",
+    "gq_fee": "30,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "VLB Janakiammal College of Arts & Science (Autonomous)",
     "course": "BA English",
-    "gq_fee": "\u20b916,000",
+    "gq_fee": "17,500/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 450 / PG 600 | Admission UG 6,000 / PG 7,500"
   },
   {
     "college": "VLB Janakiammal College of Arts & Science (Autonomous)",
     "course": "B.Sc Maths",
-    "gq_fee": "\u20b916,000",
+    "gq_fee": "17,500/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 450 / PG 600 | Admission UG 6,000 / PG 7,500"
   },
   {
     "college": "VLB Janakiammal College of Arts & Science (Autonomous)",
     "course": "BBA",
-    "gq_fee": "\u20b926,000",
+    "gq_fee": "29,000/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 450 / PG 600 | Admission UG 6,000 / PG 7,500"
   },
   {
     "college": "VLB Janakiammal College of Arts & Science (Autonomous)",
     "course": "B.Com",
-    "gq_fee": "\u20b926,000",
+    "gq_fee": "29,000/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 450 / PG 600 | Admission UG 6,000 / PG 7,500"
   },
   {
     "college": "VLB Janakiammal College of Arts & Science (Autonomous)",
     "course": "BBA CA",
-    "gq_fee": "\u20b930,000",
+    "gq_fee": "36,000/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 450 / PG 600 | Admission UG 6,000 / PG 7,500"
   },
   {
     "college": "VLB Janakiammal College of Arts & Science (Autonomous)",
     "course": "Aviation",
-    "gq_fee": "\u20b930,000",
+    "gq_fee": "36,000/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 450 / PG 600 | Admission UG 6,000 / PG 7,500"
   },
   {
     "college": "VLB Janakiammal College of Arts & Science (Autonomous)",
     "course": "BCA",
-    "gq_fee": "\u20b930,000",
+    "gq_fee": "36,000/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 450 / PG 600 | Admission UG 6,000 / PG 7,500"
   },
   {
     "college": "VLB Janakiammal College of Arts & Science (Autonomous)",
     "course": "B.Com CA",
-    "gq_fee": "\u20b930,000",
+    "gq_fee": "36,000/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 450 / PG 600 | Admission UG 6,000 / PG 7,500"
   },
   {
     "college": "VLB Janakiammal College of Arts & Science (Autonomous)",
     "course": "IT",
-    "gq_fee": "\u20b930,000",
+    "gq_fee": "36,000/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 450 / PG 600 | Admission UG 6,000 / PG 7,500"
   },
   {
     "college": "VLB Janakiammal College of Arts & Science (Autonomous)",
     "course": "B.Sc CS",
-    "gq_fee": "\u20b933,000",
+    "gq_fee": "38,000/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 450 / PG 600 | Admission UG 6,000 / PG 7,500"
   },
   {
     "college": "VLB Janakiammal College of Arts & Science (Autonomous)",
     "course": "AIML",
-    "gq_fee": "\u20b933,000",
+    "gq_fee": "38,000/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 450 / PG 600 | Admission UG 6,000 / PG 7,500"
   },
   {
     "college": "VLB Janakiammal College of Arts & Science (Autonomous)",
     "course": "IT",
-    "gq_fee": "\u20b933,000",
+    "gq_fee": "38,000/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 450 / PG 600 | Admission UG 6,000 / PG 7,500"
   },
   {
     "college": "VLB Janakiammal College of Arts & Science (Autonomous)",
     "course": "Viscom",
-    "gq_fee": "\u20b933,000",
+    "gq_fee": "38,000/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 450 / PG 600 | Admission UG 6,000 / PG 7,500"
   },
   {
     "college": "VLB Janakiammal College of Arts & Science (Autonomous)",
     "course": "DCFS",
-    "gq_fee": "\u20b933,000",
+    "gq_fee": "38,000/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 450 / PG 600 | Admission UG 6,000 / PG 7,500"
   },
   {
     "college": "VLB Janakiammal College of Arts & Science (Autonomous)",
     "course": "BBA Logistics",
-    "gq_fee": "\u20b932,000",
+    "gq_fee": "35,000/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 450 / PG 600 | Admission UG 6,000 / PG 7,500"
   },
   {
     "college": "VLB Janakiammal College of Arts & Science (Autonomous)",
     "course": "B.Com FinTech",
-    "gq_fee": "\u20b932,000",
+    "gq_fee": "35,000/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 450 / PG 600 | Admission UG 6,000 / PG 7,500"
   },
   {
     "college": "VLB Janakiammal College of Arts & Science (Autonomous)",
     "course": "B.Sc CS-DA",
-    "gq_fee": "\u20b932,000",
+    "gq_fee": "35,000/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 450 / PG 600 | Admission UG 6,000 / PG 7,500"
   },
@@ -5952,21 +5952,21 @@
   {
     "college": "VLB Janakiammal College of Arts & Science (Autonomous)",
     "course": "M.Com",
-    "gq_fee": "\u20b912,000",
+    "gq_fee": "22,000/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 450 / PG 600 | Admission UG 6,000 / PG 7,500"
   },
   {
     "college": "VLB Janakiammal College of Arts & Science (Autonomous)",
     "course": "M.Sc CS",
-    "gq_fee": "\u20b912,000",
+    "gq_fee": "22,000/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 450 / PG 600 | Admission UG 6,000 / PG 7,500"
   },
   {
     "college": "VLB Janakiammal College of Arts & Science (Autonomous)",
     "course": "Maths",
-    "gq_fee": "\u20b912,000",
+    "gq_fee": "22,000/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 450 / PG 600 | Admission UG 6,000 / PG 7,500"
   },
@@ -5987,42 +5987,42 @@
   {
     "college": "Bishop Appasamy College of Arts & Science",
     "course": "B.Com",
-    "gq_fee": "\u20b922,700",
+    "gq_fee": "25,700/sem",
     "mq_fee": "\u2014",
     "notes": "Admission UG & PG 3,000 | Hostel 23,000\u201350,000/yr + Mess 3,300/month"
   },
   {
     "college": "Bishop Appasamy College of Arts & Science",
     "course": "B.Com CA",
-    "gq_fee": "\u20b922,700",
+    "gq_fee": "25,700/sem",
     "mq_fee": "\u2014",
     "notes": "Admission UG & PG 3,000 | Hostel 23,000\u201350,000/yr + Mess 3,300/month"
   },
   {
     "college": "Bishop Appasamy College of Arts & Science",
     "course": "PA",
-    "gq_fee": "\u20b922,700",
+    "gq_fee": "25,700/sem",
     "mq_fee": "\u2014",
     "notes": "Admission UG & PG 3,000 | Hostel 23,000\u201350,000/yr + Mess 3,300/month"
   },
   {
     "college": "Bishop Appasamy College of Arts & Science",
     "course": "BBA",
-    "gq_fee": "\u20b916,600",
+    "gq_fee": "23,700/sem",
     "mq_fee": "\u2014",
     "notes": "Admission UG & PG 3,000 | Hostel 23,000\u201350,000/yr + Mess 3,300/month"
   },
   {
     "college": "Bishop Appasamy College of Arts & Science",
     "course": "BBA CA",
-    "gq_fee": "\u20b916,600",
+    "gq_fee": "23,700/sem",
     "mq_fee": "\u2014",
     "notes": "Admission UG & PG 3,000 | Hostel 23,000\u201350,000/yr + Mess 3,300/month"
   },
   {
     "college": "Bishop Appasamy College of Arts & Science",
     "course": "BA English",
-    "gq_fee": "\u20b916,600",
+    "gq_fee": "23,700/sem",
     "mq_fee": "\u2014",
     "notes": "Admission UG & PG 3,000 | Hostel 23,000\u201350,000/yr + Mess 3,300/month"
   },
@@ -6043,21 +6043,21 @@
   {
     "college": "Bishop Appasamy College of Arts & Science",
     "course": "B.Sc CDF",
-    "gq_fee": "\u20b926,200",
+    "gq_fee": "31,700/sem",
     "mq_fee": "\u2014",
     "notes": "Admission UG & PG 3,000 | Hostel 23,000\u201350,000/yr + Mess 3,300/month"
   },
   {
     "college": "Bishop Appasamy College of Arts & Science",
     "course": "CS&HM",
-    "gq_fee": "\u20b926,200",
+    "gq_fee": "31,700/sem",
     "mq_fee": "\u2014",
     "notes": "Admission UG & PG 3,000 | Hostel 23,000\u201350,000/yr + Mess 3,300/month"
   },
   {
     "college": "Bishop Appasamy College of Arts & Science",
     "course": "Viscom",
-    "gq_fee": "\u20b926,200",
+    "gq_fee": "31,700/sem",
     "mq_fee": "\u2014",
     "notes": "Admission UG & PG 3,000 | Hostel 23,000\u201350,000/yr + Mess 3,300/month"
   },
@@ -6071,35 +6071,35 @@
   {
     "college": "Bishop Appasamy College of Arts & Science",
     "course": "PG (M.Com",
-    "gq_fee": "\u20b918,400",
+    "gq_fee": "26,400/sem",
     "mq_fee": "\u2014",
     "notes": "Admission UG & PG 3,000 | Hostel 23,000\u201350,000/yr + Mess 3,300/month"
   },
   {
     "college": "Bishop Appasamy College of Arts & Science",
     "course": "MCA",
-    "gq_fee": "\u20b918,400",
+    "gq_fee": "26,400/sem",
     "mq_fee": "\u2014",
     "notes": "Admission UG & PG 3,000 | Hostel 23,000\u201350,000/yr + Mess 3,300/month"
   },
   {
     "college": "Bishop Appasamy College of Arts & Science",
     "course": "MA English",
-    "gq_fee": "\u20b918,400",
+    "gq_fee": "26,400/sem",
     "mq_fee": "\u2014",
     "notes": "Admission UG & PG 3,000 | Hostel 23,000\u201350,000/yr + Mess 3,300/month"
   },
   {
     "college": "Bishop Appasamy College of Arts & Science",
     "course": "M.Sc CDF",
-    "gq_fee": "\u20b918,400",
+    "gq_fee": "26,400/sem",
     "mq_fee": "\u2014",
     "notes": "Admission UG & PG 3,000 | Hostel 23,000\u201350,000/yr + Mess 3,300/month"
   },
   {
     "college": "Bishop Appasamy College of Arts & Science",
     "course": "MSW)",
-    "gq_fee": "\u20b918,400",
+    "gq_fee": "26,400/sem",
     "mq_fee": "\u2014",
     "notes": "Admission UG & PG 3,000 | Hostel 23,000\u201350,000/yr + Mess 3,300/month"
   },
@@ -6113,252 +6113,252 @@
   {
     "college": "Sankara Arts College (Autonomous - Science & Commerce)",
     "course": "B.Com CA",
-    "gq_fee": "\u20b929,000",
+    "gq_fee": "30,000/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 200 / PG 300 | Admission 5,000 | Hostel rent 20k-30k/yr + Mess 55,000/yr"
   },
   {
     "college": "Sankara Arts College (Autonomous - Science & Commerce)",
     "course": "IT",
-    "gq_fee": "\u20b929,000",
+    "gq_fee": "30,000/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 200 / PG 300 | Admission 5,000 | Hostel rent 20k-30k/yr + Mess 55,000/yr"
   },
   {
     "college": "Sankara Arts College (Autonomous - Science & Commerce)",
     "course": "B.Com",
-    "gq_fee": "\u20b926,000",
+    "gq_fee": "29,000/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 200 / PG 300 | Admission 5,000 | Hostel rent 20k-30k/yr + Mess 55,000/yr"
   },
   {
     "college": "Sankara Arts College (Autonomous - Science & Commerce)",
     "course": "BBA CA",
-    "gq_fee": "\u20b926,000",
+    "gq_fee": "29,000/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 200 / PG 300 | Admission 5,000 | Hostel rent 20k-30k/yr + Mess 55,000/yr"
   },
   {
     "college": "Sankara Arts College (Autonomous - Science & Commerce)",
     "course": "B.Sc AIML",
-    "gq_fee": "\u20b926,000",
+    "gq_fee": "29,000/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 200 / PG 300 | Admission 5,000 | Hostel rent 20k-30k/yr + Mess 55,000/yr"
   },
   {
     "college": "Sankara Arts College (Autonomous - Science & Commerce)",
     "course": "CS-DA",
-    "gq_fee": "\u20b926,000",
+    "gq_fee": "29,000/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 200 / PG 300 | Admission 5,000 | Hostel rent 20k-30k/yr + Mess 55,000/yr"
   },
   {
     "college": "Sankara Arts College (Autonomous - Science & Commerce)",
     "course": "IT",
-    "gq_fee": "\u20b926,000",
+    "gq_fee": "29,000/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 200 / PG 300 | Admission 5,000 | Hostel rent 20k-30k/yr + Mess 55,000/yr"
   },
   {
     "college": "Sankara Arts College (Autonomous - Science & Commerce)",
     "course": "CS&HM",
-    "gq_fee": "\u20b926,000",
+    "gq_fee": "29,000/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 200 / PG 300 | Admission 5,000 | Hostel rent 20k-30k/yr + Mess 55,000/yr"
   },
   {
     "college": "Sankara Arts College (Autonomous - Science & Commerce)",
     "course": "M.Com",
-    "gq_fee": "\u20b920,000",
+    "gq_fee": "22,000/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 200 / PG 300 | Admission 5,000 | Hostel rent 20k-30k/yr + Mess 55,000/yr"
   },
   {
     "college": "Sankara Arts College (Autonomous - Science & Commerce)",
     "course": "M.Sc CS",
-    "gq_fee": "\u20b920,000",
+    "gq_fee": "22,000/sem",
     "mq_fee": "\u2014",
     "notes": "App UG 200 / PG 300 | Admission 5,000 | Hostel rent 20k-30k/yr + Mess 55,000/yr"
   },
   {
     "college": "Kongunadu Arts & Science College (Autonomous)",
     "course": "B.Com B&I",
-    "gq_fee": "\u20b932,000",
+    "gq_fee": "33,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Kongunadu Arts & Science College (Autonomous)",
     "course": "IT",
-    "gq_fee": "\u20b932,000",
+    "gq_fee": "33,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Kongunadu Arts & Science College (Autonomous)",
     "course": "B.Sc CT",
-    "gq_fee": "\u20b930,000",
+    "gq_fee": "35,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Kongunadu Arts & Science College (Autonomous)",
     "course": "Biotech",
-    "gq_fee": "\u20b930,000",
+    "gq_fee": "35,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Kongunadu Arts & Science College (Autonomous)",
     "course": "CDF",
-    "gq_fee": "\u20b930,000",
+    "gq_fee": "35,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Kongunadu Arts & Science College (Autonomous)",
     "course": "Psychology",
-    "gq_fee": "\u20b930,000",
+    "gq_fee": "35,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Kongunadu Arts & Science College (Autonomous)",
     "course": "BCA",
-    "gq_fee": "\u20b930,000",
+    "gq_fee": "35,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Kongunadu Arts & Science College (Autonomous)",
     "course": "M.Sc Chemistry",
-    "gq_fee": "\u20b930,000",
+    "gq_fee": "35,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Kongunadu Arts & Science College (Autonomous)",
     "course": "Biochem",
-    "gq_fee": "\u20b930,000",
+    "gq_fee": "35,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Kongunadu Arts & Science College (Autonomous)",
     "course": "CS",
-    "gq_fee": "\u20b930,000",
+    "gq_fee": "35,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Kongunadu Arts & Science College (Autonomous)",
     "course": "Biotech",
-    "gq_fee": "\u20b930,000",
+    "gq_fee": "35,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Kongunadu Arts & Science College (Autonomous)",
     "course": "M.A Tamil",
-    "gq_fee": "\u20b910,000",
+    "gq_fee": "17,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Kongunadu Arts & Science College (Autonomous)",
     "course": "English",
-    "gq_fee": "\u20b910,000",
+    "gq_fee": "17,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nirmala College for Women (Autonomous) - Self Finance",
     "course": "BCA",
-    "gq_fee": "\u20b925,000",
+    "gq_fee": "30,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nirmala College for Women (Autonomous) - Self Finance",
     "course": "B.Com (IT",
-    "gq_fee": "\u20b925,000",
+    "gq_fee": "30,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nirmala College for Women (Autonomous) - Self Finance",
     "course": "CA",
-    "gq_fee": "\u20b925,000",
+    "gq_fee": "30,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nirmala College for Women (Autonomous) - Self Finance",
     "course": "IB&F",
-    "gq_fee": "\u20b925,000",
+    "gq_fee": "30,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nirmala College for Women (Autonomous) - Self Finance",
     "course": "E-Com",
-    "gq_fee": "\u20b925,000",
+    "gq_fee": "30,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nirmala College for Women (Autonomous) - Self Finance",
     "course": "BA",
-    "gq_fee": "\u20b925,000",
+    "gq_fee": "30,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nirmala College for Women (Autonomous) - Self Finance",
     "course": "PA)",
-    "gq_fee": "\u20b925,000",
+    "gq_fee": "30,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nirmala College for Women (Autonomous) - Self Finance",
     "course": "B.Sc CS",
-    "gq_fee": "\u20b925,000",
+    "gq_fee": "30,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nirmala College for Women (Autonomous) - Self Finance",
     "course": "CS with AI",
-    "gq_fee": "\u20b925,000",
+    "gq_fee": "30,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nirmala College for Women (Autonomous) - Self Finance",
     "course": "IT",
-    "gq_fee": "\u20b925,000",
+    "gq_fee": "30,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nirmala College for Women (Autonomous) - Self Finance",
     "course": "Data Science",
-    "gq_fee": "\u20b925,000",
+    "gq_fee": "30,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nirmala College for Women (Autonomous) - Self Finance",
     "course": "CDF",
-    "gq_fee": "\u20b925,000",
+    "gq_fee": "30,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nirmala College for Women (Autonomous) - Self Finance",
     "course": "Cyber",
-    "gq_fee": "\u20b925,000",
+    "gq_fee": "30,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
@@ -6379,35 +6379,35 @@
   {
     "college": "Nirmala College for Women (Autonomous) - Self Finance",
     "course": "BA English",
-    "gq_fee": "\u20b97,000",
+    "gq_fee": "9,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nirmala College for Women (Autonomous) - Self Finance",
     "course": "Maths",
-    "gq_fee": "\u20b97,000",
+    "gq_fee": "9,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nirmala College for Women (Autonomous) - Self Finance",
     "course": "Tamil",
-    "gq_fee": "\u20b97,000",
+    "gq_fee": "9,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nirmala College for Women (Autonomous) - Self Finance",
     "course": "M.A English",
-    "gq_fee": "\u20b916,000",
+    "gq_fee": "20,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nirmala College for Women (Autonomous) - Self Finance",
     "course": "Human Resource",
-    "gq_fee": "\u20b916,000",
+    "gq_fee": "20,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
@@ -6449,70 +6449,70 @@
   {
     "college": "Nirmala College for Women - Aided Programs",
     "course": "B.Com",
-    "gq_fee": "\u20b97,000",
+    "gq_fee": "15,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nirmala College for Women - Aided Programs",
     "course": "BA English",
-    "gq_fee": "\u20b97,000",
+    "gq_fee": "15,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nirmala College for Women - Aided Programs",
     "course": "Economics",
-    "gq_fee": "\u20b97,000",
+    "gq_fee": "15,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nirmala College for Women - Aided Programs",
     "course": "History",
-    "gq_fee": "\u20b97,000",
+    "gq_fee": "15,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nirmala College for Women - Aided Programs",
     "course": "Botany-Zoology",
-    "gq_fee": "\u20b97,000",
+    "gq_fee": "15,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nirmala College for Women - Aided Programs",
     "course": "Maths",
-    "gq_fee": "\u20b97,000",
+    "gq_fee": "15,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nirmala College for Women - Aided Programs",
     "course": "Chemistry",
-    "gq_fee": "\u20b97,000",
+    "gq_fee": "15,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nirmala College for Women - Aided Programs",
     "course": "Geography",
-    "gq_fee": "\u20b97,000",
+    "gq_fee": "15,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nirmala College for Women - Aided Programs",
     "course": "PG (MA History",
-    "gq_fee": "\u20b96,000",
+    "gq_fee": "10,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
   {
     "college": "Nirmala College for Women - Aided Programs",
     "course": "M.Sc Maths)",
-    "gq_fee": "\u20b96,000",
+    "gq_fee": "10,000/sem",
     "mq_fee": "\u2014",
     "notes": ""
   },
