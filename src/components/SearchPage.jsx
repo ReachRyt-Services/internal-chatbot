@@ -1,6 +1,6 @@
 import feeData    from '../data/fee_data.json'
 import cutoffData from '../data/cutoff_data.json'
-import { useState, useMemo } from 'react'
+import { useState, useMemo, useEffect } from 'react'
 
 // ── helpers ──────────────────────────────────────────────────────────────
 function normStr(s) {
