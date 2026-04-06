@@ -45,6 +45,17 @@ html, body, #root {
   font-size: 14px;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+  
+  /* Disable text selection to prevent copying */
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+/* Hide content when printing or saving as PDF */
+@media print {
+  body { display: none !important; }
 }
 
 /* ── Scrollbar ─────────────────────────────────────────────────────────── */
