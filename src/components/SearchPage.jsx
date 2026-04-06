@@ -128,12 +128,38 @@ function CutoffTab({ college }) {
   )
 }
 
+// ── Security Components ──────────────────────────────────────────────────
+function Watermark({ email }) {
+  if (!email) return null
+  // Create a grid of repeating email addresses
+  return (
+    <div className="watermark-overlay">
+      {Array.from({ length: 48 }).map((_, i) => (
+        <div key={i} className="watermark-text">{email}</div>
+      ))}
+    </div>
+  )
+}
+
 // ── Main Search + Results ─────────────────────────────────────────────────
 export default function SearchPage({ user, onLogout }) {
   const [query, setQuery]                 = useState('')
   const [submitted, setSubmitted]         = useState('')
   const [selectedCollege, setSelectedCollege] = useState(null)
   const [activeTab, setActiveTab]         = useState('fees')
+  const [isBlurred, setIsBlurred]         = useState(false)
+
+  // Focus tracking to prevent background screenshots
+  useEffect(() => {
+    const handleBlur = () => setIsBlurred(true)
+    const handleFocus = () => setIsBlurred(false)
+    window.addEventListener('blur', handleBlur)
+    window.addEventListener('focus', handleFocus)
+    return () => {
+      window.removeEventListener('blur', handleBlur)
+      window.removeEventListener('focus', handleFocus)
+    }
+  }, [])
 
   // All unique college names from both datasets
   const allColleges = useMemo(() => {
@@ -169,7 +195,8 @@ export default function SearchPage({ user, onLogout }) {
   const cutoffCount = selectedCollege ? cutoffData.filter(r => r.college === selectedCollege).length : 0
 
   return (
-    <div className="app-shell">
+    <div className={`app-shell ${isBlurred ? 'is-blurred' : ''}`}>
+      <Watermark email={user?.email} />
 
       {/* ── Header ── */}
       <header className="header">
