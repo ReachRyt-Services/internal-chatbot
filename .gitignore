@@ -6,6 +6,6 @@ dist
 .env.test.local
 .env.production.local
 *.xlsx
-cutoff_data.json
-fee_data.json
-# Note: src/data/*.json are the processed data files, keep them.
+# Ignore root JSON files, but keep src/data/*.json
+*.json
+!src/data/*.json
